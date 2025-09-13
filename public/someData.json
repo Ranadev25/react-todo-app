@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 25.99,
+    "stock": 120,
+    "description": "Ergonomic wireless mouse with 2.4GHz USB receiver.",
+    "image": "https://fakestoreapi.com/img/61U7T1koQqL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 79.99,
+    "stock": 75,
+    "description": "RGB backlit mechanical keyboard with blue switches.",
+    "image": "https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 59.50,
+    "stock": 200,
+    "description": "Lightweight running shoes for men and women.",
+    "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UX679_.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Smartwatch",
+    "category": "Electronics",
+    "price": 129.00,
+    "stock": 60,
+    "description": "Waterproof smartwatch with heart rate and fitness tracking.",
+    "image": "https://fakestoreapi.com/img/71PO5eLti6L._AC_SX679_.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Leather Wallet",
+    "category": "Accessories",
+    "price": 35.00,
+    "stock": 150,
+    "description": "Genuine leather wallet with RFID protection.",
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 49.90,
+    "stock": 85,
+    "description": "Noise-cancelling over-ear wireless Bluetooth headphones.",
+    "image": "https://fakestoreapi.com/img/81r2FjyUktL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Backpack",
+    "category": "Bags",
+    "price": 45.75,
+    "stock": 95,
+    "description": "Durable waterproof backpack for travel and school.",
+    "image": "https://fakestoreapi.com/img/71RdoeXh6jL._AC_UX679_.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Sunglasses",
+    "category": "Accessories",
+    "price": 19.99,
+    "stock": 250,
+    "description": "UV protection stylish sunglasses for men and women.",
+    "image": "https://fakestoreapi.com/img/71z3kpMAYsL._AC_UX679_.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Coffee Maker",
+    "category": "Home Appliances",
+    "price": 89.00,
+    "stock": 40,
+    "description": "Programmable coffee maker with auto shut-off feature.",
+    "image": "https://fakestoreapi.com/img/81OaXwn1x4L._AC_SX679_.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Gaming Chair",
+    "category": "Furniture",
+    "price": 199.00,
+    "stock": 30,
+    "description": "Ergonomic gaming chair with adjustable armrests and recline.",
+    "image": "https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_.jpg"
+  }
+]
